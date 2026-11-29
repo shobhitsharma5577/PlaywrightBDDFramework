@@ -1,0 +1,25 @@
+{
+  "default": {
+    "formatOptions": {
+      "snippetInterface": "async-await",
+      "html":{
+        "externalAttachments": true
+      }
+    },
+    "format": [
+      "progress-bar",
+      "html:test-results/cucumber-report.html",
+      "json:test-results/cucumber-report.json"
+    ],
+    "paths": [
+      "tests/features/login.feature"
+    ],
+    "require": [
+      "tests/stepDefinition/LoginStepDefinition.js",
+      "tests/support/Hooks.js"
+    ],
+    "dryRun": false,
+    "retry": 1,
+    "retryTagFilter": "@flaky"
+  }
+}

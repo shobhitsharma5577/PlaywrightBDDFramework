@@ -1,0 +1,26 @@
+{
+  "name": "playwrightautomation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cucumber-js",
+    "fulltest": "npx playwright test",
+    "regression": "npx playwright test --grep @regression",
+    "smoke": "npx playwright test --grep @smoke",
+    "cucumberParallelTest": "npx cucumber-js --exit --parallel 10",
+    "cucumberreport": "npx cucumber-js --exit --parallel 10 --format html:cucumber-report.html",
+    "posttest": "node CommonHelper/ReportHelper.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.3.0",
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.15.3",
+    "allure-playwright": "^3.2.2",
+    "multiple-cucumber-html-reporter": "^3.9.2"
+  }
+}
